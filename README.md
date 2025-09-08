@@ -6,10 +6,9 @@
 
 ### 📚 Sobre mí
 
-🏫 Actualmente estudio en la **Universidad Nacional de Colombia**  
-🐧 Descubriendo el mundo de **Linux** y aprendiendo nuevas tecnologías  
-📫 Puedes contactarme: **broseror@gmail.com**  
-😄 Pronombres: **Él / He**  
+Actualmente estudio en la **Universidad Nacional de Colombia**  
+Aprendiendo nuevas tecnologías  
+Puedes contactarme: **broseror@gmail.com**   
 
 ---
 
